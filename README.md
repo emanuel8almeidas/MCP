@@ -56,10 +56,18 @@ You can also register this server (or any third-party MCP server) with the `clau
 claude mcp add mcp-server -s user -- node /absolute/path/to/mcp-server/build/index.js
 ```
 
-The same pattern works for other MCP servers distributed via npm. For example, [Perplexity's MCP server](https://github.com/perplexity-ai/mcp-server):
+The same pattern works for other MCP servers distributed via npm. A couple of examples:
+
+[Perplexity's MCP server](https://github.com/perplexity-ai/mcp-server) (requires an API key):
 
 ```bash
 claude mcp add perplexity -s user --env PERPLEXITY_API_KEY="your-api-key" -- npx -y @perplexity-ai/mcp-server
+```
+
+[Playwright's MCP server](https://github.com/microsoft/playwright-mcp) (browser automation, no API key needed):
+
+```bash
+claude mcp add playwright -s user -- npx -y @playwright/mcp@latest
 ```
 
 - `-s user` registers the server at user scope (all projects); use `-s project` to scope it to the current repo instead.
