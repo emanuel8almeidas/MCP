@@ -3,3 +3,8 @@ build/
 *.log
 .env
 .DS_Store
+
+# claude-ads (paid-ads) runtime artifacts
+.claude/skills/ads/.venv/
+.claude-ads/
+__pycache__/
